@@ -12,17 +12,14 @@ Proyecto desarrollado con el objetivo de explorar el manejo de datos dinámicos,
 ```text
 weather-app/
 ├── public/
-│   └── assets/
-│       └── icons/
+│   └── vite.svg
 ├── src/
-│   ├── components/
-│   ├── services/
-│   │   └── weatherApi.js
-│   ├── assets/
-│   │   └── images/
-│   ├── styles/
-│   │   └── style.css
+│   ├── assest/
+│               ├──componentes/
+│               └──react.svg
+│   ├── App.css
 │   ├── App.jsx
+│   ├── index.css
 │   └── main.jsx
 ├── index.html
 ├── package.json
